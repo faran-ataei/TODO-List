@@ -1,0 +1,31 @@
+.hamburger-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 24px;
+  z-index: 1001;
+}
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 280px;
+  height: 100%;
+  transition: left 0.3s ease;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.sidebar.open {
+  left: 0;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.hamburger-btn {
+  font-size: 25px;
+}
+
+.close-btn {
+  font-size: 25px;
+}

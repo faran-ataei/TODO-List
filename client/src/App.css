@@ -1,0 +1,231 @@
+body {
+  background: #e3e9f1 !important;
+}
+
+@media (max-width: 1000px) {
+  .top-navbar {
+    width: 100% !important;
+    height: 0px !important;
+    background: #fff;
+  }
+
+  .middle-navbar {
+    left: 0 !important;
+    width: 100% !important;
+  }
+
+  .search-input {
+    position: relative;
+    left: 70px;
+  }
+  .navbar-for-middle {
+    flex-direction: column !important;
+    gap: 30px;
+    align-items: center;
+    padding: 20px 0px !important;
+  }
+  #login-signup {
+    position: fixed !important;
+    width: 200px;
+    top: 150px !important;
+    right: 32% !important;
+  }
+  .add-task {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+  }
+}
+
+.add-task {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+}
+
+.top-navbar {
+  position: fixed;
+  width: 18% !important;
+  height: 100vh;
+  background: #fff;
+}
+
+.middle-navbar {
+  position: relative;
+  left: 18%;
+  width: 75%;
+}
+
+.search-bar {
+  width: 280px;
+}
+
+.navbar-for-middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+}
+
+.title-top-nav {
+  text-align: center;
+  padding: 20px 0px;
+}
+
+.tasks-menu {
+  padding: 20px 0px;
+}
+
+.nav-link {
+  display: block;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border-bottom-left-radius: 3px;
+  border-top-left-radius: 3px;
+  background-color: #f8f9fa;
+  color: #212529;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #e2e6ea;
+  border-color: #adb5bd;
+}
+
+.nav-link.active {
+  background-color: #f2ccf2;
+  color: #212529;
+  font-weight: bold;
+  border-right: 4px solid red;
+}
+
+.middle-cards {
+  margin: 20px 0;
+  position: relative;
+  left: 40px;
+}
+
+.parent-of-cards {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.title {
+  font-size: 16px !important;
+  height: 25px;
+}
+
+.change-model {
+  width: 93%;
+}
+
+.image-icon {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.dashed-of-carts {
+  width: 100%;
+  margin: 20px 0px;
+  border-top: 2px dashed #e3e9f1;
+}
+
+.nav-select {
+  width: 100px;
+  border: none;
+  outline: none;
+  background: none;
+  cursor: pointer;
+}
+
+.deadline {
+  margin-top: 60px;
+}
+
+.description {
+  font-size: 14px;
+}
+
+.uncompleted-btn {
+  background: #d4c655 !important;
+  color: rgb(202, 52, 52) !important;
+  border: none !important;
+  border-radius: 50px !important;
+  padding: 5px 10px !important;
+}
+
+.completed-btn {
+  background: #8dc876 !important;
+  color: rgb(54, 119, 0) !important;
+  border: none !important;
+  border-radius: 50px !important;
+  padding: 5px 10px !important;
+}
+
+.options-icon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.star-icon {
+  position: relative;
+  top: 2px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.trash-icon {
+  width: 20px;
+  height: 32px;
+  cursor: pointer;
+  margin: 0 10px;
+  user-select: none;
+}
+
+.modal {
+  top: 15% !important;
+}
+
+.directory-btn {
+  background: transparent !important;
+  color: #000 !important;
+  border: none !important;
+}
+
+.directory-name {
+  background: palevioletred;
+  width: 30%;
+  display: inline !important;
+  text-align: center;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  position: relative;
+  top: -40px;
+  left: 195px;
+}
+
+.web-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 70%;
+  background: rgb(207, 220, 180);
+}
+
+.parent-of-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#login-signup {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 30px 40px;
+}
