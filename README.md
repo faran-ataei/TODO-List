@@ -79,6 +79,10 @@ Bash
 
 npm run dev
 
+📸 Preview
+
+![TODO List Preview](./preview.png)
+
 👨‍💻 Author
 
 Faran Ataei
