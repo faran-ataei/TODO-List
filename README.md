@@ -34,19 +34,18 @@ Follow these steps to set up and run the project locally.
 ```bash
 git clone [https://github.com/faran-ataei/TODO-List.git](https://github.com/faran-ataei/TODO-List.git)
 cd TODO-List
+```
 
-2. Backend Setup
-
+### 2. Backend Setup
 Navigate to the server directory and install dependencies:
-Bash
-
-cd server # (Or your specific backend folder name)
+```bash
+cd server
 npm install
+```
 
-Environment Variables (Backend):
-Create a .env file in the root of your backend directory and add the following keys:
-Code snippet
-
+**Environment Variables (Backend):**
+Create a `.env` file in the root of your backend directory and add the following keys:
+```env
 PORT=5000
 MONGODB_URI="your_mongodb_connection_string"
 BASE_URL="http://localhost:5000"
@@ -54,37 +53,37 @@ SECRET_KEY="your_jwt_secret_key"
 MAILER_SEND_API_KEY="your_mailer_api_key"
 EMAIL="your_sender_email_address"
 PASSWORD="your_email_password_or_app_password"
+```
 
-Run the Server:
-Bash
-
+**Run the Server:**
+```bash
 npm run dev
+```
 
-3. Frontend Setup
-
+### 3. Frontend Setup
 Navigate to the client directory and install dependencies:
-Bash
-
-cd client # (Or your specific frontend folder name)
+```bash
+cd client
 npm install
+```
 
-Environment Variables (Frontend):
-Create a .env or .env.local file in the root of your frontend directory and add your API URL:
-Code snippet
-
+**Environment Variables (Frontend):**
+Create a `.env` or `.env.local` file in the root of your frontend directory and add your API URL:
+```env
 VITE_API_URL="http://localhost:5000"
+```
 
-Run the Client:
-Bash
-
+**Run the Client:**
+```bash
 npm run dev
+```
 
-📸 Preview
+## 📸 Preview
 
 ![TODO List Preview](./preview.png)
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Faran Ataei
-
-    GitHub: @faran-ataei
+**Faran Ataei**
+- GitHub: [@faran-ataei](https://github.com/faran-ataei)
+- LinkedIn: [@faran-ataei](https://www.linkedin.com/in/faran-ataei/)
